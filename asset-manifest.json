@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Nxt-Trendz-App/static/css/main.8bd20198.chunk.css",
+    "main.js": "/Nxt-Trendz-App/static/js/main.fc6874dd.chunk.js",
+    "main.js.map": "/Nxt-Trendz-App/static/js/main.fc6874dd.chunk.js.map",
+    "runtime-main.js": "/Nxt-Trendz-App/static/js/runtime-main.25cbae88.js",
+    "runtime-main.js.map": "/Nxt-Trendz-App/static/js/runtime-main.25cbae88.js.map",
+    "static/js/2.4edf63d5.chunk.js": "/Nxt-Trendz-App/static/js/2.4edf63d5.chunk.js",
+    "static/js/2.4edf63d5.chunk.js.map": "/Nxt-Trendz-App/static/js/2.4edf63d5.chunk.js.map",
+    "index.html": "/Nxt-Trendz-App/index.html",
+    "static/css/main.8bd20198.chunk.css.map": "/Nxt-Trendz-App/static/css/main.8bd20198.chunk.css.map",
+    "static/js/2.4edf63d5.chunk.js.LICENSE.txt": "/Nxt-Trendz-App/static/js/2.4edf63d5.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.25cbae88.js",
+    "static/js/2.4edf63d5.chunk.js",
+    "static/css/main.8bd20198.chunk.css",
+    "static/js/main.fc6874dd.chunk.js"
+  ]
+}
